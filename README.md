@@ -11,7 +11,7 @@ Platform data engineering *end-to-end* berbasis cloud gratis untuk mengolah data
 | :--- | :--- | :--- |
 | Mada Kumba Avicenna | L200240057 | Role 1: Ingestion & Time-Window Engineer (+ Role 4 bersama) |
 | Satria Maulana Hidayat | L200240042 | Role 2: Spark & Warehouse Engineer (+ Role 4 bersama) |
-| Faqih Indra Budiman | L200240024 | Role 3: Dashboard & Cloud Deployment Engineer (+ Role 4 bersama) |
+| Faqih Indra Budiman | L200240024 | Role 3: Dashboard & Cloud Deployment Engineer & laporan (+ Role 4 bersama) |
 
 ## Arsitektur Singkat
 `USGS FDSNWS REST API (HTTPS)` → `PySpark ETL di Google Colab (Chunking 24h UTC, Quality Gates, Feature Engineering)` → `Supabase PostgreSQL (IPv4 Session Pooler, Idempotent UPSERT ON CONFLICT)` → `Streamlit Community Cloud (st.secrets + Cache TTL 300s)`
