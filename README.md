@@ -41,3 +41,6 @@ Platform data engineering *end-to-end* berbasis cloud gratis untuk mengolah data
 - **Clean (`fact_earthquakes`):** 4.559 event (95,44%), 0 duplikat `event_id` setelah re-run
 - **Quarantined (`fact_earthquakes_quarantine`):** 218 event/run (`NEGATIVE_OR_NULL_MAGNITUDE`: 141; `NEGATIVE_OR_NULL_DEPTH`: 77)
 - **Run audit:** 2 eksekusi berstatus `SUCCESS` (`241,56 s` dan `36,0 s`)
+
+penutup
+Wasallamualaikum wr.wb
