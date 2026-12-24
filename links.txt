@@ -1,0 +1,18 @@
+Final Project — Infrastructure and Platforms Data Science (IPDS)
+Judul    : Time-Windowed Cloud Data Platform (USGS Earthquake API)
+Kelompok : Group X
+
+Anggota Kelompok:
+1. Mada Kumba Avicenna    (L200240057) — Role 1: Ingestion & Time-Window Engineer (shared Role 4)
+2. Satria Maulana Hidayat (L200240042) — Role 2: Spark & Warehouse Engineer (shared Role 4)
+3. Faqih Indra Budiman    (L200240024) — Role 3: Dashboard & Cloud Deployment Engineer (shared Role 4)
+
+Repository GitHub (Public):
+https://github.com/mackz-624/tugas-ahir-IPSD
+(Clone URL: https://github.com/mackz-624/tugas-ahir-IPSD.git)
+
+Live Streamlit Community Cloud Dashboard:
+https://tugas-ahir-ipsd-6xex9rhvfnyfunzps6frzp.streamlit.app/
+
+Time Window UTC yang Di-ingest:
+2026-12-01T00:00:00Z s/d 2026-12-12T23:59:59Z
